@@ -297,7 +297,10 @@ say so rather than "fixing" the system.
 - **No fixed MXT supply cap** (elastic, EmissionController). The token
   chain is deferred; don't assume Polygon.
 - **Prohibited dependencies:** Flutter, Couchbase / Capella,
-  Databricks, Cloudflare D1, Capacitor. CouchDB is retired.
+  Databricks, Capacitor. CouchDB is retired.
+- **Cloudflare D1 is allowed for logging and CMS content only**
+  (owner, 2026-12-05). It is never a source of truth for identity,
+  money or personal data; those stay on the sources of truth.
 - **Post-quantum migration path** for every new cryptographic
   primitive.
 - **Locked counts** (the Bundu Order's register), such as 17 Mukoko
